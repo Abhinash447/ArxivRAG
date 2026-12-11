@@ -5,7 +5,7 @@ from groq import Groq
 
 load_dotenv()
 
-MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+MODEL = os.getenv("GROQ_MODEL")
 NOT_FOUND = "I could not find this information in the provided dataset."
 
 SYSTEM_PROMPT = f"""You are ArxivRAG, an assistant that answers questions about research papers.
