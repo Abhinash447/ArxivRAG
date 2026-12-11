@@ -5,7 +5,7 @@ from groq import Groq
 
 load_dotenv()
 
-MODEL = os.getenv("GROQ_MODEL")
+MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 NOT_FOUND = "I could not find this information in the provided dataset."
 
 SYSTEM_PROMPT = f"""You are ArxivRAG, an assistant that answers questions about research papers.
