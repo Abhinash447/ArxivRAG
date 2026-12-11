@@ -1,0 +1,26 @@
+# Secrets (never commit these)
+.env
+.streamlit/secrets.toml
+kaggle.json
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large raw data (only the small subset is committed)
+data/*.json
+data/*.jsonl
+data/*.zip

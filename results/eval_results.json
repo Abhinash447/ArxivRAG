@@ -1,0 +1,70 @@
+{
+  "n_in_scope": 40,
+  "n_out_of_scope": 15,
+  "retrieval": {
+    "hit@1": 0.95,
+    "hit@3": 1.0,
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "mrr": 0.975
+  },
+  "threshold_sweep": [
+    {
+      "threshold": 0.15,
+      "in_scope_pass": 1.0,
+      "oos_rejected": 0.0,
+      "balanced": 0.5
+    },
+    {
+      "threshold": 0.2,
+      "in_scope_pass": 1.0,
+      "oos_rejected": 0.2,
+      "balanced": 0.6
+    },
+    {
+      "threshold": 0.25,
+      "in_scope_pass": 1.0,
+      "oos_rejected": 0.5333333333333333,
+      "balanced": 0.7666666666666666
+    },
+    {
+      "threshold": 0.3,
+      "in_scope_pass": 1.0,
+      "oos_rejected": 0.8,
+      "balanced": 0.9
+    },
+    {
+      "threshold": 0.35,
+      "in_scope_pass": 1.0,
+      "oos_rejected": 0.9333333333333333,
+      "balanced": 0.9666666666666667
+    },
+    {
+      "threshold": 0.4,
+      "in_scope_pass": 1.0,
+      "oos_rejected": 0.9333333333333333,
+      "balanced": 0.9666666666666667
+    },
+    {
+      "threshold": 0.45,
+      "in_scope_pass": 0.975,
+      "oos_rejected": 1.0,
+      "balanced": 0.9875
+    },
+    {
+      "threshold": 0.5,
+      "in_scope_pass": 0.975,
+      "oos_rejected": 1.0,
+      "balanced": 0.9875
+    }
+  ],
+  "suggested_threshold": 0.45,
+  "e2e": {
+    "threshold": 0.25,
+    "k": 5,
+    "in_scope_answered": 1.0,
+    "target_paper_cited": 0.8666666666666667,
+    "bad_citations_total": 0,
+    "oos_refused": 1.0
+  }
+}
