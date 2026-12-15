@@ -69,7 +69,7 @@ ArxivRAG/
 ## Setup
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Abhinash447/ArxivRAG
 cd ArxivRAG
 
 python -m venv venv
